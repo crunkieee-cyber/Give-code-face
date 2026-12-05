@@ -1,6 +1,6 @@
 # Display the welcome banner and instructions for the quiz
 print("""=========================================
-WELCOME TO THE GENERAL KNOWLEDGE QUIZ!
+WELCOME TO THE CS 111 QUIZ!!
 ==========================================
 HOW TO PLAY & WIN:
 You will be asked 5 multiple-choice questions one by one.
