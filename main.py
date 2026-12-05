@@ -30,13 +30,20 @@ answers = ("B", "B", "C", "A", "B")
 guesses = []
 question_no = 0
 
+while True:
 #Input user's preferred username
-user_name = input("Enter your username: ").strip()
-#displays text when username is displayed
-if user_name.isalpha():
-    print("Nice username!!")
-else:
-    print("That is such a cool username!")
+    user_name = input("Enter your username: ").strip()
+#continues to ask user to enter their username if no value is entered
+    if user_name == "":
+        print("Please enter your username: ")
+        continue
+#displays text when username is entered and breaks out of the loop
+    elif user_name.isalpha():
+        print("Nice username!!")
+        break
+    else:
+        print("That is such a cool username!")
+        break
     
 # Keep prompting until the user enters a valid target percentage between 1 and 100
 while True:
@@ -56,14 +63,13 @@ for question in questions:
 
     for option in options[question_no]:
         print(option)
-# Convert input to uppercase so lowercase entries like 'a' still match 'A'
+# Ask and Convert input to uppercase so lowercase entries like 'a' still match 'A'
     answer = input("Enter your guess (A, B, C or D): ").upper()
 # Validate input using 'and' (must fail all 4 valid choices to be flagged invalid), then check if the answer is correct
     if answer == "":
         print("No option was selected")
     elif answer != "A" and answer != "B" and answer != "C" and answer != "D":
         print("Invalid Option!")
-
     elif answer == answers[question_no]:
         print("CORRECT!")
         score.append(answer)
@@ -92,6 +98,6 @@ print(f"GRADE: {grade}%")
 if grade < target_grade:
     print(f"Unfortunately {user_name} you couldn't meet your target score :). Better luck next time.")
 else:
-    print(f"Congratulaions {user_name}, target met, WELL DONE!")
+    print(f"Congratulations {user_name}, target met, WELL DONE!")
 
 
