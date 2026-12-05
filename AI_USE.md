@@ -77,3 +77,5 @@ Question 5: "5. What is the key functional difference between a network switch a
 - D. A switch enforces public key cryptography, whereas a router compresses contiguous groups of IPv6 zeroes.
 Correct Answer: B
 Explanation: A switch forwards frames between devices on the same local network (LAN) using MAC addresses, while a router connects separate networks together (such as your LAN to the internet) using IP addresses.
+
+**Generated Output:** A single-page React web application styled with a high-contrast slate-and-white card layout, interactive A–D option buttons alongside a custom text input for edge-case validation, immediate feedback banners with 1–2 sentence concept explanations, and a side-by-side results comparison screen.
