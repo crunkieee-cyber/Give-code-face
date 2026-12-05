@@ -80,7 +80,7 @@ Explanation: A switch forwards frames between devices on the same local network 
 
 **Generated Output:** A single-page React web application styled with a high-contrast slate-and-white card layout, interactive A–D option buttons alongside a custom text input for edge-case validation, immediate feedback banners with 1–2 sentence concept explanations, and a side-by-side results comparison screen.
 
-##Prompt 2
+## Prompt 2
 Apply these visual text edits:
 
     Change text from "50%" to "Exceed your target" (on element "strong" at "src/routes/index.tsx:166")
