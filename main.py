@@ -92,6 +92,6 @@ print(f"GRADE: {grade}%")
 if grade < target_grade:
     print(f"Unfortunately {user_name} you couldn't meet your target score :). Better luck next time.")
 else:
-    print(f"Yayyy, {user_name} target met, WELL DONE!")
+    print(f"Congratulaions {user_name}, target met, WELL DONE!")
 
 
