@@ -1,11 +1,17 @@
 # Give-code-face
 
 ## Details
-**Name:** Mikel Dwaah Boakye|
-**Cohort:** D|
-**Brief:** Quiz game (Asks five questions on a CS 111 topic, one after another, gives feedback
+- **Name:** Mikel Dwaah Boakye
+- **Cohort:** CS111 c2030 Cohort D
+- **Selected Brief:** Quiz game (Asks five questions on a CS 111 topic, one after another, gives feedback
 on each answer, and prints the final score with a message based on it)
 
+## How to Run `main.py`
+1. Ensure Python 3 is installed on your computer.
+2. Clone or download this repository and open a terminal inside the project folder.
+3. Run the script using:
+   ```bash
+   python main.py
 
 ## CS111 Quiz App
 **App URL:** https://cs111-quiz-and-why.lovable.app
