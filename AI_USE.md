@@ -66,3 +66,5 @@ Question 5: "5. What is the key functional difference between a network switch a
 - C. A switch creates encrypted VPN tunnels, whereas a router manages CPU clock cycles across motherboard traces.
 - D. A switch enforces public key cryptography, whereas a router compresses contiguous groups of IPv6 zeroes.
 Correct Answer: B
+
+**What was genereated:** Lovable generated the initial interactive CS 111 Quiz web app featuring the welcome and setup screen (with username validation and 1–100 target score checks), the 5 one-by-one multiple-choice questions with blank/invalid input handling, and the final results screen comparing guesses against the answer key.
