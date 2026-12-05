@@ -78,13 +78,13 @@ grade = ( len(score) / len(answers) ) * 100
 # Display all user guesses side by side with the answer key and final percentage
 print("----- RESULTS -----")
 
-print("GUESSES: ")
-for y in guesses:
-    print(y, end=", ")
+print("GUESSES:")
+for guess in guesses:
+    print(guess, end=", ")
 print()
-print("ANSWERS:     ")
-for x in answers:
-    print(x, end=", ")
+print("ANSWERS:")
+for answer in answers:
+    print(answer, end=", ")
 
 print()
 print(f"GRADE: {grade}%")
