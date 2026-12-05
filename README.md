@@ -1,4 +1,8 @@
 # Give-code-face
+
+## Live App
+**App URL:** https://cs111-quiz-and-why.lovable.app
+
 ## Test Results
 Both the Python terminal script (`main.py`) and the Lovable web frontend were tested against the same 6 cases to confirm identical validation and scoring behavior:
 
