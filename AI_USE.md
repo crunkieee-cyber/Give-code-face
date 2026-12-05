@@ -1,4 +1,8 @@
-## Prompt 1
+## AI platforms used
+Google Gemini's Hydrogen model was used defining the initial prompt for the web app created by lovable
+Lovable AI was used in vibe coding the web and and adjusting the user interface
+
+## Prompt 1 - From Gemini into Lovable
 
 Build a clean, modern, interactive single-page web application called "CS 111 Quiz" based on my revised Python quiz logic.
 
@@ -80,30 +84,30 @@ Explanation: A switch forwards frames between devices on the same local network 
 
 **Generated Output:** A single-page React web application styled with a high-contrast slate-and-white card layout, interactive A–D option buttons alongside a custom text input for edge-case validation, immediate feedback banners with 1–2 sentence concept explanations, and a side-by-side results comparison screen.
 
-## Prompt 2
+## Prompt 2 - Lovable
 Apply these visual text edits:
 
     Change text from "50%" to "Exceed your target" (on element "strong" at "src/routes/index.tsx:166")
     Change text from "To pass" to "\n" (on element "span" at "src/routes/index.tsx:167")
     Change text from "Top marks" to "Excellent\u00a0\nperformance\n\n" (on element "span" at "src/routes/index.tsx:171")
 
-## Prompt 3
+## Prompt 3 - Lovable
 
 align the text evenly and properly to look more appealing
 
-## Prompt 4
+## Prompt 4 - Lovable
 
 i want this to be shown in the user input section that immediately the user is inputs them in it these statement under the input box and not on this page
 
-## Prompt 5 
+## Prompt 5 - Lovable
 
 i don't want the user to be able to click to select the answers but to type
 
-## Prompt 6
+## Prompt 6 - Lovable
 
 i want that when the answer is given, if any spaces are entered before or after the answer it should be taken out
 
-## Prompt 7
+## Prompt 7 - Lovable
 
 i want that when the answer is given, if any spaces are entered before or after the answer it should be taken out
 
