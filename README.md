@@ -1,9 +1,9 @@
 # Give-code-face
 
 ## Details 
-**Name: **Mikel Dwaah Boakye
-**Cohort: **D
-**Brief: **Quiz game (Asks five questions on a CS 111 topic, one after another, gives feedback
+** Name: **Mikel Dwaah Boakye
+** Cohort: **D
+** Brief: **Quiz game (Asks five questions on a CS 111 topic, one after another, gives feedback
 on each answer, and prints the final score with a message based on it)
 
 
