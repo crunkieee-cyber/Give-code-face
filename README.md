@@ -1,6 +1,6 @@
 # Give-code-face
 
-## Details 
+## Details
 **Name:** Mikel Dwaah Boakye
 **Cohort:** D
 **Brief:** Quiz game (Asks five questions on a CS 111 topic, one after another, gives feedback
