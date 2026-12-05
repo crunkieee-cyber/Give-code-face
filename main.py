@@ -35,7 +35,7 @@ while True:
     user_name = input("Enter your username: ").strip()
 #continues to ask user to enter their username if no value is entered
     if user_name == "":
-        print("Please enter your username: ")
+        print("No username was entered")
         continue
 #displays text when username is entered and breaks out of the loop
     elif user_name.isalpha():
