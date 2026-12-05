@@ -1,5 +1,5 @@
 ## AI platforms used
-Google Gemini's Hydrogen model was used defining the initial prompt for the web app created by lovable
+Google Gemini's Hydrogen model was used in defining the initial prompt for the web app created by lovable
 Lovable AI was used in vibe coding the web and and adjusting the user interface
 
 ## Prompt 1 - From Gemini into Lovable
