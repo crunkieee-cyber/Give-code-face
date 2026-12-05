@@ -1,5 +1,12 @@
 # Give-code-face
 
+## Details 
+**Name: **Mikel Dwaah Boakye
+**Cohort: **D
+**Brief: **Quiz game (Asks five questions on a CS 111 topic, one after another, gives feedback
+on each answer, and prints the final score with a message based on it)
+
+
 ## CS111 Quiz App
 **App URL:** https://cs111-quiz-and-why.lovable.app
 
