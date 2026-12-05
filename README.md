@@ -1,11 +1,12 @@
 # Give-code-face
 ## Test Results
+Both the Python terminal script (`main.py`) and the Lovable web frontend were tested against the same 6 cases to confirm identical validation and scoring behavior:
 
-| Test Case | Inputs Used | Python (`main.py`) Output | Web App Output |
-| :--- | :--- | :--- | :--- |
-| **1. Normal (Target Met)** | Username: `Mikel`, Target: `60`, Answers: `B, B, C, A, B` | `"Nice username!!"`, `GRADE: 100.0%`, `"Congratulations Mikel, target met, WELL DONE!"` | *(Fill in after Part 2)* |
-| **2. Normal (Target Missed)** | Username: `Mikel1`, Target: `80`, Answers: `B, B, A, D, C` | `"That is such a cool username!"`, `GRADE: 40.0%`, `"Unfortunately Mikel1 you couldn't meet your target score :). Better luck next time."` | *(Fill in after Part 2)* |
-| **3. Boundary (Exact Tie)** | Username: `Mikel`, Target: `60`, Answers: `B, B, C, D, C` | `"Nice username!!"`, `GRADE: 60.0%`, `"Congratulations Mikel, target met, WELL DONE!" | *(Fill in after Part 2)* |
-| **4. Bad Target Input** | Username: `Mikel`, Target: `0`, then `60` | `"Nice username!!"`, `"Target grade is out of range"` (re-prompts), then `"Hope you meet your target score. GOOD LUCK!!"` after `60` | *(Fill in after Part 2)* |
-| **5. Blank & Invalid Quiz Answer** | Username: `Mikel`, Target: `60`, Answers: `[Enter]`, `Z`, `b`, `A`, `B` | `"Nice username!!"`, `"Unfortunately Mikel you couldn't meet your target score :). Better luck next time."`, Q1: `"No option was selected"`, Q2: `"Invalid Option!"`, Q4&5: `"CORRECT!"`, `GRADE: 40.0%` | *(Fill in after Part 2)* |
-| **6. Blank Username** | Username: `""` (empty), then `"Mikel"` | Rejects empty username, prints `"Please enter your username:"`, Re-prompted `"Enter your username: "` then accepts valid username | *(Fill in after Part 2)* |
+| Test Case | Inputs Used | Expected Behavior | Python (`main.py`) Output | Web App Output |
+| :--- | :--- | :--- | :--- | :--- |
+| **1. Blank Username** | Username: `""` (empty), then `"Mikel"` | Rejects empty username, prints `"Please enter your username:"`, then accepts valid username | Re-prompted `"Please enter your username: "` then displayed `"Nice username!!"` | Re-prompted `"Please enter your username:"` then displayed `"Nice username!!"` |
+| **2. Target Met** | Username: `"Mikel"`, Target: `60`, Answers: `B, B, C, A, B` | Letters-only greeting, calculates `100.0%`, displays target-met message | `"Nice username!!"`, `GRADE: 100.0%`, `"Congratulations Mikel, target met, WELL DONE!"` | `"Nice username!!"`, `GRADE: 100.0%`, `"Congratulations Mikel, target met, WELL DONE!"` |
+| **3. Target Missed** | Username: `"Mikel12"`, Target: `80`, Answers: `B, A, D, C, A` | Alphanumeric greeting, calculates `20.0%`, displays target-missed message | `"That is such a cool username!"`, `GRADE: 20.0%`, `"Unfortunately Mikel12 you couldn't meet your target score :). Better luck next time."` | `"That is such a cool username!"`, `GRADE: 20.0%`, `"Unfortunately Mikel12 you couldn't meet your target score :). Better luck next time."` |
+| **4. Exact Tie** | Username: `"Ama"`, Target: `60`, Answers: `B, B, C, D, A` | Calculates `60.0%`, counts tie (`grade >= target_grade`) as meeting target | `GRADE: 60.0%`, `"Congratulations Ama, target met, WELL DONE!"` | `GRADE: 60.0%`, `"Congratulations Ama, target met, WELL DONE!"` |
+| **5. Out-of-Range Target** | Username: `"Kojo"`, Target: `0` (then `150`, then `50`) | Rejects values `< 1` or `> 100` until a valid percentage is entered | Printed `"Target grade is out of range"` twice, then accepted `50` | Printed `"Target grade is out of range"` twice, then accepted `50` |
+| **6. Blank & Invalid Answers** | Username: `"Esi"`, Target: `40`, Answers: `""`, `"E"`, `"9"`, `"A"`, `"B"` | Flags blank as `"No option was selected"` and non-A/B/C/D as `"Invalid Option!"` with `0` points | Flagged `""` and `"E"`/`"9"` without awarding points; scored `40.0%` (`"Congratulations Esi, target met, WELL DONE!"`) | Flagged `""` and `"E"`/`"9"` without awarding points; scored `40.0%` (`"Congratulations Esi, target met, WELL DONE!"`) |
