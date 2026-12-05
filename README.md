@@ -1,6 +1,6 @@
 # Give-code-face
 
-## Live App
+## CS111 Quiz App
 **App URL:** https://cs111-quiz-and-why.lovable.app
 
 ## Test Results
