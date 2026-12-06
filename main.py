@@ -24,7 +24,7 @@ options = (("A.Hardware, Software, Networks, Security, and Cloud", "B.Hardware, 
            ("A.By placing a Foreign Key in one table that connects to the Primary Key of another table.", "B.By locking both tables in an unstructured NoSQL document framework.", "C.By storing qualitative metadata inside an isolated data dictionary.", "D.By creating a composite index within a single-user spreadsheet file."),
            ("A.A switch converts analog voice signals into digital packets, whereas a router translates domain names to IP addresses.", "B.A switch connects hosts within a single Local Area Network (LAN), whereas a router directs traffic between different networks.", "C.A switch creates encrypted VPN tunnels, whereas a router manages CPU clock cycles across motherboard traces.", "D.A switch enforces public key cryptography, whereas a router compresses contiguous groups of IPv6 zeroes."))
 
-# Initialize lists to track correct answers and user guesses, plus a counter for the current question index
+# Create lists to track correct answers and user guesses as well as a counter for the current question index
 score = []
 answers = ("B", "B", "C", "A", "B")
 guesses = []
